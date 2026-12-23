@@ -14,12 +14,14 @@ Each package has its own repository and catalogue. Enable only the repositories 
 
 Login to OPNsense shell.
 1. Execute the below commands in OPNsense shell (either as root user or use sudo)
-`sudo fetch -o /usr/local/etc/pkg/repos/guru-repo.conf https://gspannu.github.io/OPN-Plugins/guru-repo.conf`
-`sudo pkg update -f`
-2. On OPNsense, login to GUI. Go to System> Firmware> Plugins, Enable Show Community Plugins
+```
+sudo fetch -o /usr/local/etc/pkg/repos/guru-repo.conf https://gspannu.github.io/OPN-Plugins/guru-repo.conf;
+sudo pkg update -f;
+```
+2. On OPNsense, login to GUI. Go to System> Firmware> Plugins, Enable Show Community Plugins.
 3. Search for guru, it will list a few plugins like BlockyUI, <others>, etc...
-4. Install the required plugin
-5. Refresh the browser page to reload OPNsense GUI
+4. Install the required plugin.
+5. Refresh the browser page to reload OPNsense GUI.
 
 or do everything manually and Run as root on a compatible OPNsense system:
 ```sh
@@ -31,7 +33,7 @@ pkg install -r guru-repo-blockyui os-blocky-ui-guru
 ```
 _Replace the links above as suitable for the individual plugin you wish to install._
 
-### 3.Upgrade for individual plugins
+### 3. Upgrade for individual plugins
 ```sh
 pkg update -f -r guru-repo-blockyui #or name as appropriate
 pkg upgrade -n -r guru-repo-blockyui os-blocky-ui-guru #or name as appropriate
